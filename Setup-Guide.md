@@ -38,6 +38,12 @@ Tool to take screenshots. Very similar to lightshot
 Github cli tool
 [Oficial Documentation](https://cli.github.com/)
 
+
+## Snap Programs
+
+`sudo snap install diff-so-fancy firefox postman spotify vlc utorrent wsp`
+
+
 ## Docker
 
 [Oficial Documentation](https://docs.docker.com/engine/install/ubuntu/)
