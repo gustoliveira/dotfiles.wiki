@@ -1,5 +1,93 @@
+> [!WARNING]  
+> This wiki is presuming you cloned this dotfile repository in `$HOME/projects`
+
+## Symbolic links
+
+1. .bash_aliases
+
+`ln -s $HOME/projects/dotfiles/.bash_aliases .bash_aliases`
+
+2. .ideavimrc
+
+`ln -s $HOME/projects/dotfiles/android_studio/.ideavimrc .ideavimrc`
+
+3. .gitconfig
+
+`ln -s $HOME/projects/dotfiles/git/.gitconfig .gitconfig`
+
+## APT programs
+
+`sudo apt install git curl build-essentials cmake clangd eslint flameshot gcc jq ninja-build vim autojump btop flameshot gh`
+
+#### autojump
+
+Faster way to navigate through filesystem
+
+[Oficial Documentation](https://github.com/wting/autojump)
+
+#### btop
+
+Improved htop to monitore computer usage
+
+#### flameshot 
+
+Tool to take screenshots. Very similar to lightshot
+
+#### gh
+
+Github cli tool
+[Oficial Documentation](https://cli.github.com/)
+
+## Docker
+
+[Oficial Documentation](https://docs.docker.com/engine/install/ubuntu/)
+
+1. Set up Docker's apt repository.
+
+```
+# Add Docker's official GPG key:
+sudo apt-get update
+sudo apt-get install ca-certificates curl
+sudo install -m 0755 -d /etc/apt/keyrings
+sudo curl -fsSL https://download.docker.com/linux/ubuntu/gpg -o /etc/apt/keyrings/docker.asc
+sudo chmod a+r /etc/apt/keyrings/docker.asc
+
+# Add the repository to Apt sources:
+echo \
+  "deb [arch=$(dpkg --print-architecture) signed-by=/etc/apt/keyrings/docker.asc] https://download.docker.com/linux/ubuntu \
+  $(. /etc/os-release && echo "$VERSION_CODENAME") stable" | \
+  sudo tee /etc/apt/sources.list.d/docker.list > /dev/null
+sudo apt-get update
+```
+2. Install the Docker packages.
+
+`sudo apt-get install docker-ce docker-ce-cli containerd.io docker-buildx-plugin docker-compose-plugin`
+
+
+### [Manage Docker as a non-root user](https://docs.docker.com/engine/install/linux-postinstall/#manage-docker-as-a-non-root-user)
+
+1. Create the docker group
+
+`sudo groupadd docker`
+
+2. Add your user to the docker group
+
+`sudo usermod -aG docker $USER`
+
+3. Log out and log back in so that your group membership is re-evaluated or run the following command to activate the changes to groups
+
+`newgrp docker`
+
+4. Verify that you can run docker commands without sudo
+
+`docker ps`
+
+
 ## ASDF
 
+[Oficial Documentation](https://asdf-vm.com/guide/getting-started.html)
+
+### How to install
 1. Install dependencies
 `sudo apt install curl git dirmngr gpg gawk`
 
@@ -15,7 +103,7 @@ Add the following lines to `~/.bashrc`
 . "$HOME/.asdf/completions/asdf.bash"
 ```
 
-### How to use asdf
+### How to use
 
 1. Add a plugin
 
@@ -35,6 +123,61 @@ Add the following lines to `~/.bashrc`
 asdf local flutter 3.22.3    # Set version only the current directory
 asdf global flutter 3.22.3   # Set version globally
 ```
+
+## Neovim
+
+[Oficial Documentation](https://neovim.io/)
+
+### How to install
+
+1. Create symbolic link to `dotfiles/nvim`
+
+`ln -s $HOME/projects/dotfiles/nvim .config/nvim`
+
+2. Install via snap
+
+`sudo snap install nvim`
+
+3. Install VimPlug
+
+[Oficial Documentation](https://github.com/junegunn/vim-plug)
+
+```
+sh -c 'curl -fLo "${XDG_DATA_HOME:-$HOME/.local/share}"/nvim/site/autoload/plug.vim --create-dirs \
+       https://raw.githubusercontent.com/junegunn/vim-plug/master/plug.vim'
+```
+
+## TMUX
+
+[Oficial Documentation](https://github.com/tmux/tmux/wiki)
+
+1. Install via apt
+
+`sudo snap install tmux`
+
+2. Create symbolic link to `dotfiles/tmux/.tmux.conf`
+
+`ln -s $HOME/projects/dotfiles/tmux/.tmux.conf .tmux.conf`
+
+3. Install Tmux Plugin Manager (TPM)
+
+`git clone https://github.com/tmux-plugins/tpm ~/.tmux/plugins/tpm`
+
+## fzf
+
+[Oficial Documentation](https://junegunn.github.io/fzf/)
+
+1. Install via git clone
+
+```
+git clone --depth 1 https://github.com/junegunn/fzf.git ~/.fzf
+~/.fzf/install
+```
+> [!IMPORTANT]  
+> While running the install script, confirm options to update config file, implement autocomplete and commands to enable `ctrl+r` for example
+
+
+
 
 
 
