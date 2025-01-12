@@ -182,6 +182,40 @@ git clone --depth 1 https://github.com/junegunn/fzf.git ~/.fzf
 > [!IMPORTANT]  
 > While running the install script, confirm options to update config file, implement autocomplete and commands to enable `ctrl+r` for example
 
+## Ghostty Terminal
+
+[Oficial Documentation](https://ghostty.org/docs)
+
+1. Install zig 0.13
+
+```
+asdf plugin add zig
+asdf install zig 0.13.0
+asdf global zig 0.13.0
+```
+
+2. Install dependencies
+
+`sudo apt install libgtk-4-dev libadwaita-1-dev`
+
+3. Clone github repository
+
+```
+git clone https://github.com/ghostty-org/ghostty $HOME/.ghostty
+cd $HOME/.ghostty
+```
+
+4. Install Ghostty system wide 
+
+`sudo zig build -p /usr -Doptimize=ReleaseFast`
+
+> [!IMPORTANT]  
+> Is necessary to install system wide to ensure it's possible to access through icon entry point too
+
+5. Add symbolic link to config file
+
+`ln -s $HOME/projects/dotfiles/ghostty/config $HOME/.config/ghostty/config`
+
 
 
 
