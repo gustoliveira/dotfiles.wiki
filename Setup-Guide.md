@@ -17,7 +17,7 @@
 
 ## APT programs
 
-`sudo apt install git curl build-essentials cmake clangd eslint flameshot gcc jq ninja-build vim autojump btop flameshot gh`
+`sudo apt install git curl build-essential cmake clangd eslint flameshot gcc jq ninja-build vim autojump btop flameshot gh`
 
 #### autojump
 
