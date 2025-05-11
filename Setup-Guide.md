@@ -41,7 +41,7 @@ Github cli tool
 
 ## Snap Programs
 
-`sudo snap install diff-so-fancy firefox postman spotify vlc utorrent wsp`
+`sudo snap install diff-so-fancy firefox postman spotify vlc utorrent wps-office`
 
 
 ## Docker
