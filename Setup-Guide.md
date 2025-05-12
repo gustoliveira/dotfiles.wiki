@@ -5,15 +5,15 @@
 
 1. .bash_aliases
 
-`ln -s $HOME/projects/dotfiles/.bash_aliases .bash_aliases`
+`ln -s $HOME/projects/dotfiles/.bash_aliases ~/.bash_aliases`
 
 2. .ideavimrc
 
-`ln -s $HOME/projects/dotfiles/android_studio/.ideavimrc .ideavimrc`
+`ln -s $HOME/projects/dotfiles/android_studio/.ideavimrc ~/.ideavimrc`
 
 3. .gitconfig
 
-`ln -s $HOME/projects/dotfiles/git/.gitconfig .gitconfig`
+`ln -s $HOME/projects/dotfiles/git/.gitconfig ~/.gitconfig`
 
 ## APT programs
 
