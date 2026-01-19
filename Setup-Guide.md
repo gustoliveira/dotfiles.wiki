@@ -17,7 +17,7 @@
 
 ## APT programs
 
-`sudo apt install git curl build-essential cmake clangd eslint flameshot gcc jq ninja-build vim autojump btop flameshot gh`
+`sudo apt install git curl build-essential cmake clangd eslint flameshot gcc jq ninja-build autojump btop flameshot gh eza xclip tldr net-tools dirmngr gpg gawk`
 
 #### autojump
 
@@ -157,7 +157,7 @@ sh -c 'curl -fLo "${XDG_DATA_HOME:-$HOME/.local/share}"/nvim/site/autoload/plug.
 
 [Oficial Documentation](https://github.com/tmux/tmux/wiki)
 
-1. Install via apt
+1. Install via snap
 
 `sudo snap install tmux`
 
